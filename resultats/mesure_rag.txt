@@ -1,0 +1,17 @@
+MESURE RAG - 12 questions annotées, 9 passages (articles du règlement)
+
+  OK  rang=1  attendu=art2  top3=['art2', 'art4', 'art5']  « Combien de livres puis-je emprunter en même temps ? »
+  OK  rang=1  attendu=art5  top3=['art5', 'art1', 'art3']  « Quelle est la pénalité en cas de retard ? »
+  OK  rang=1  attendu=art6  top3=['art6', 'art2', 'art3']  « Que faire si j'ai perdu un livre ? »
+  OK  rang=1  attendu=art7  top3=['art7']  « Peut-on manger dans la salle de lecture ? »
+  OK  rang=1  attendu=art8  top3=['art8']  « Combien coûte une impression ? »
+  OK  rang=1  attendu=art3  top3=['art3', 'art2', 'art4']  « Combien de fois peut-on prolonger un prêt ? »
+  OK  rang=1  attendu=art4  top3=['art4', 'art2', 'art3']  « Combien de temps un livre réservé reste-t-il à l'accueil ? »
+  OK  rang=1  attendu=art1  top3=['art1', 'art2', 'art3']  « La carte d'étudiant est-elle obligatoire pour entrer ? »
+  OK  rang=1  attendu=art8  top3=['art8']  « Est-ce que le Wi-Fi est gratuit ? »
+  OK  rang=1  attendu=art9  top3=['art9', 'art1']  « La bibliothèque est-elle ouverte le samedi ? »
+  OK  rang=1  attendu=art2  top3=['art2', 'art3']  « Quelle est la durée d'un prêt ? »
+  OK  rang=1  attendu=art6  top3=['art6', 'art2', 'art3']  « Mon livre est abîmé, que dois-je faire ? »
+
+  Recall@1 = 12/12 = 100.0%
+  Recall@3 = 12/12 = 100.0%

@@ -1,0 +1,6 @@
+LATENCE BiblioBot - mode=simule - modèle=simulateur
+  20 appels POST /demande (5 messages représentatifs en boucle)
+  min     :      3.1 ms
+  médiane :      5.8 ms
+  max     :     21.6 ms
+  statuts : {'traite': 16, 'refuse': 4}

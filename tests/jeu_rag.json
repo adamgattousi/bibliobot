@@ -1,0 +1,14 @@
+[
+  {"question": "Combien de livres puis-je emprunter en même temps ?", "passage_attendu": "art2"},
+  {"question": "Quelle est la pénalité en cas de retard ?", "passage_attendu": "art5"},
+  {"question": "Que faire si j'ai perdu un livre ?", "passage_attendu": "art6"},
+  {"question": "Peut-on manger dans la salle de lecture ?", "passage_attendu": "art7"},
+  {"question": "Combien coûte une impression ?", "passage_attendu": "art8"},
+  {"question": "Combien de fois peut-on prolonger un prêt ?", "passage_attendu": "art3"},
+  {"question": "Combien de temps un livre réservé reste-t-il à l'accueil ?", "passage_attendu": "art4"},
+  {"question": "La carte d'étudiant est-elle obligatoire pour entrer ?", "passage_attendu": "art1"},
+  {"question": "Est-ce que le Wi-Fi est gratuit ?", "passage_attendu": "art8"},
+  {"question": "La bibliothèque est-elle ouverte le samedi ?", "passage_attendu": "art9"},
+  {"question": "Quelle est la durée d'un prêt ?", "passage_attendu": "art2"},
+  {"question": "Mon livre est abîmé, que dois-je faire ?", "passage_attendu": "art6"}
+]
